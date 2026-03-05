@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>11 Days in Hell - Official Website</title>
+    <style>
+        body {
+            background: linear-gradient(to bottom, #000000, #001a33); /* Dark black to deep blue gradient reflecting the tunnel descent */
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-image: url('cover.jpg'); /* Replace with your cover image path */
+            background-size: cover;
+            background-position: center;
+            height: 60vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            position: relative;
+            box-shadow: 0 0 20px rgba(0, 191, 255, 0.5); /* Cyan glow for the ethereal light beam */
+        }
+        header::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to bottom, rgba(0, 0, 0, 0.3), rgba(0, 26, 51, 0.7)); /* Overlay gradient for deepening despair */
+        }
+        header h1 {
+            font-size: 3em;
+            z-index: 1;
+            text-shadow: 0 0 10px #00bfff; /* Glowing text to mimic the light from above */
+        }
+        header p {
+            font-size: 1.5em;
+            z-index: 1;
+        }
+        section {
+            padding: 40px 20px;
+            max-width: 800px;
+            margin: 0 auto;
+            background: rgba(0, 0, 0, 0.8); /* Semi-transparent black for shadowy atmosphere */
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 0 15px rgba(0, 191, 255, 0.3); /* Subtle cyan interaction for tension */
+        }
+        .synopsis {
+            background: linear-gradient(to right, #001a33, #003366); /* Blue shades interacting to show fragile equilibrium turning chaotic */
+            border-left: 5px solid #00bfff;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+        .excerpt {
+            font-style: italic;
+            color: #cccccc;
+        }
+        .author {
+            text-align: center;
+        }
+        .preorder {
+            text-align: center;
+            font-size: 1.2em;
+            color: #00bfff; /* Cyan for hope amidst darkness */
+        }
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            max-width: 400px;
+            margin: 20px auto;
+        }
+        .contact-form input, .contact-form textarea {
+            margin-bottom: 10px;
+            padding: 10px;
+            background: #001a33;
+            border: 1px solid #00bfff;
+            color: #ffffff;
+        }
+        .contact-form button {
+            padding: 10px;
+            background-color: #00bfff;
+            color: #000000;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #000000;
+        }
+        /* Animation for falling feel */
+        @keyframes subtle-fall {
+            0% { transform: translateY(0); opacity: 1; }
+            100% { transform: translateY(5px); opacity: 0.8; }
+        }
+        section {
+            animation: subtle-fall 2s ease-in-out infinite alternate;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div>
+            <h1>11 Days in Hell</h1>
+            <p>By Seif Mohamed SamyEldeeb</p>
+        </div>
+    </header>
+
+    <section id="about">
+        <h2>About the Book</h2>
+        <div class="synopsis">
+            <p>In the gripping novel "11 Days in Hell," sixteen-year-old Emily navigates the crumbling equilibrium of her family life, marked by financial strain and her parents' hushed arguments. Seeking escape, she attends a party and impulsively borrows her cousin's car for a joyride. What begins as a bid for freedom spirals into a nightmare of accusation and adversity over eleven harrowing days. This story explores themes of fragility, rebellion, and resilience in the face of domestic discord and personal hell.</p>
+        </div>
+    </section>
+
+    <section id="excerpt">
+        <h2>Excerpt from Chapter 1: The Fragile Equilibrium</h2>
+        <p class="excerpt">
+            The air in Emily’s house had grown thin, like a worn-out sweater stretched too many times. It was a silence that spoke volumes, a hushed choreography of avoidance between her parents. The once-familiar rhythm of their lives had fractured, replaced by the staccato of slammed doors, the brittle sound of forced pleasantries, and the echoing hollowness of unspoken grievances...
+        </p>
+    </section>
+
+    <section id="author">
+        <h2>About the Author</h2>
+        <div class="author">
+            <p>Seif Mohamed SamyEldeeb is a passionate storyteller drawing from real-life inspirations to craft compelling narratives about adolescence, family dynamics, and personal growth. Based in Kuwait, his debut novel "11 Days in Hell" captures the raw emotions of a young girl facing life's harshest trials.</p>
+        </div>
+    </section>
+
+    <section id="preorder">
+        <h2>Coming Soon!</h2>
+        <p class="preorder">The book is coming soon. For pre-orders, contact via WhatsApp: +965 98814648 or email: seifeldeeb472@gmail.com</p>
+        <form class="contact-form" action="https://formspree.io/f/your-form-id" method="POST"> <!-- Replace with your Formspree or similar backend endpoint for actual submission -->
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Message (e.g., Pre-order request)" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+        <p>Note: This form uses a third-party service like Formspree for backend handling. Sign up at formspree.io to get your endpoint.</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Seif Mohamed SamyEldeeb. All rights reserved.</p>
+    </footer>
+</body>
+</html>
